@@ -1,34 +1,17 @@
  <!DOCTYPE html>
-<html lang="en">
-<head>
+ <html lang="en">
+ <head>
   <meta charset="UTF-8">
-  <title>Password Keeper</title>
-   
-</head>
-<body>
-  <h1>Password Keeper</h1>
-  <p>Total Passwords: <span id="total">0</span></p>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+ </head>
+ <body>
+  <button id="getBtn">GET</button>
+  <button id="postBtn">POST</button>
+  <button id="putBtn">PUT</button>
+  <button id="delBtn">DELETE</button>
 
-  <form onsubmit="handlePasswordevent(event)">
-    <label>Title: </label>
-    <input type="text" id="title"  name ="title">
-    <br>
-    <label>Password: </label>
-    <input type="text" id="password"  name="password">
-    <br>
-    <button type="submit" id="addBtn">Add</button>
-  </form>
-
-  <div style="margin-top: 20px;">
-    <label>Search: </label>
-    <input type="text" id="search" placeholder="Search by title...">
-  </div>
-
-  <div id="passwordList">
-    <h3>All Passwords</h3>
-    <ul id="list"></ul>
-  </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.11.0/axios.min.js" referrerpolicy="no-referrer"></script>
   <script src="first.js"></script>
-</body>
-</html>
+ </body>
+ </html>
